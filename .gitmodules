@@ -20,6 +20,10 @@
 [submodule "mire"]
 	path = mire
 	url = https://github.com/WangLabCSU/mire
+[submodule "padjust"]
+	path = padjust
+	url = https://github.com/WangLabCSU/padjust
+	subdir = r
 [submodule "rpkgkit"]
 	path = rpkgkit
 	url = https://github.com/WangLabCSU/rpkgkit
